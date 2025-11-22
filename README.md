@@ -54,7 +54,7 @@ These packages are used for:
 - `async` – async helpers (used in original Bitfinex example)
 - `moment` – timestamps
 - `crc-32` – checksum verification for the order book
-
+- original bitfinex example https://gist.github.com/prdn/b8c067c758aab7fa3bf715101086b47c
 ---
 
 ## 3. Running the recorder
